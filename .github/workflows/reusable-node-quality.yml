@@ -40,7 +40,8 @@ jobs:
 
   e2e:
     name: E2E Tests with Playwright
-    runs-on: ubuntu-latest
+    # Playwright no soporta todavía ubuntu-latest (26.04): se fija 24.04
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
